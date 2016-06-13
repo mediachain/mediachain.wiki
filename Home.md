@@ -1,1 +1,3 @@
-Welcome to the mediachain wiki!
+Contents:
+
+* [Mediachain Glossary](https://github.com/mediachain/mediachain/wiki/Glossary)
